@@ -1,0 +1,4 @@
+-keep class io.flutter.** { *; }
+-keep class io.flutter.plugins.** { *; }
+-keep class com.google.android.gms.ads.** { *; }
+-dontwarn io.flutter.embedding.**

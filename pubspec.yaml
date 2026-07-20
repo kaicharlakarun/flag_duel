@@ -1,0 +1,66 @@
+name: flag_duel
+description: Flag Duel - World Quiz Battle. Guess flags, duel AI, conquer every continent.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local storage - save XP, levels, streaks, settings
+  shared_preferences: ^2.2.2
+
+  # AdMob - banner, interstitial, rewarded, app open ads
+  google_mobile_ads: ^5.1.0
+
+  # Smooth animations - score reveals, level ups, answer flash
+  flutter_animate: ^4.5.0
+
+  # Sound effects - correct, wrong, level up
+  audioplayers: ^6.0.0
+
+  # Share daily challenge score card
+  share_plus: ^9.0.0
+  flutter_local_notifications: ^18.0.0
+  timezone: ^0.9.4
+
+  # App review prompt
+  in_app_review: ^2.0.9
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#080B12"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/flags/
+    - assets/sounds/
+
+  fonts:
+    - family: Syne
+      fonts:
+        - asset: assets/fonts/Syne-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Syne-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Syne-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Syne-ExtraBold.ttf
+          weight: 800
